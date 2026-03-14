@@ -1,0 +1,8 @@
+
+--------------------------------------------------
+TO: test@test.com
+DATE: 3/7/2026 12:32:49 PM
+SUBJECT: Application Confirmation: Software Engineer
+--------------------------------------------------
+Hello Test,<br><br>This email confirms that your application for the position of <b>Software Engineer</b> at <b>Tech Corp</b> has been successfully received.<br><br>Our recruitment team will review your profile shortly.<br><br>Best regards,<br>The Recruitment Team
+--------------------------------------------------

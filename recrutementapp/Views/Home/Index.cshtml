@@ -1,0 +1,58 @@
+﻿@model IEnumerable<recrutementapp.Models.JobOffer>
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="hero-section text-center text-white py-5 mb-5 rounded-3 shadow-lg">
+    <div class="container py-5">
+        <h1 class="display-3 fw-bold mb-4">Find Your Dream Job</h1>
+        <p class="lead mb-4 fs-4 text-white-50">Discover the best opportunities from top companies around the world.</p>
+        <div class="mt-5">
+            <a asp-controller="Job" asp-action="Index" class="btn btn-light btn-lg px-subtitle me-sm-3 fw-bold text-primary rounded-pill shadow-sm">Browse All Jobs</a>
+            <a asp-controller="Job" asp-action="Create" class="btn btn-outline-light btn-lg px-subtitle fw-bold rounded-pill">Post a Job</a>
+        </div>
+    </div>
+</div>
+
+<div class="container mb-5">
+    <h2 class="mb-5 text-center fw-bold text-dark">Latest Opportunities</h2>
+    
+    @if (Model == null || !Model.Any())
+    {
+        <div class="alert alert-info text-center shadow-sm rounded-3">
+            <h4 class="alert-heading">No jobs found!</h4>
+            <p class="mb-0">Job offers will appear here once they are posted. Check back soon!</p>
+        </div>
+    }
+    else
+    {
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-5">
+            @foreach (var job in Model)
+            {
+                <div class="col">
+                    <div class="card h-100 job-card shadow-sm border-0 bg-white">
+                        <div class="card-body p-4">
+                            <h5 class="card-title fw-bold text-primary mb-1">@job.Title</h5>
+                            <h6 class="card-subtitle mb-3 text-secondary fw-semibold">@job.Company</h6>
+                            <p class="card-text text-muted description-clamp">@job.Description</p>
+                        </div>
+                        <ul class="list-group list-group-flush border-0 px-3">
+                            <li class="list-group-item bg-transparent text-secondary small border-0 py-1">
+                                📍 <span class="fw-medium">@job.Location</span>
+                            </li>
+                            <li class="list-group-item bg-transparent text-secondary small border-0 py-1 pb-3">
+                                🕒 Posted @job.CreatedAt.ToString("MMM dd, yyyy")
+                            </li>
+                        </ul>
+                        <div class="card-footer bg-transparent border-top-0 p-4 pt-0 text-center">
+                            <div class="d-grid gap-2">
+                                <a asp-controller="Job" asp-action="Details" asp-route-id="@job.Id" class="btn btn-outline-primary btn-sm rounded-pill fw-bold">View Details</a>
+                                <a asp-controller="Job" asp-action="Apply" asp-route-id="@job.Id" class="btn btn-primary btn-sm rounded-pill fw-bold shadow-sm">Apply Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>

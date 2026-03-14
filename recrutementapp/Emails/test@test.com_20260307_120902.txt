@@ -1,0 +1,8 @@
+
+--------------------------------------------------
+TO: test@test.com
+DATE: 3/7/2026 12:09:02 PM
+SUBJECT: Application Status Update: Software Engineer
+--------------------------------------------------
+Dear Test, thank you for applying to Software Engineer. Unfortunately, we have decided not to move forward with your application at this time.
+--------------------------------------------------

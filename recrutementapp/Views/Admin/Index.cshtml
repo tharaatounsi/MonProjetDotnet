@@ -1,0 +1,41 @@
+@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<h2 class="mb-4 text-center fw-bold">Admin Dashboard</h2>
+
+<div class="row g-4 mb-4">
+    <div class="col-md-4">
+        <div class="card bg-primary text-white shadow-sm h-100 rounded-3 border-0">
+            <div class="card-body py-5 text-center">
+                <h1 class="display-3 fw-bold mb-0">@ViewBag.TotalJobs</h1>
+                <p class="card-text fs-5 mt-2">Total Job Offers</p>
+            </div>
+            <div class="card-footer bg-transparent border-top-0 pb-3 text-center">
+                <a asp-action="JobOffers" class="btn btn-light btn-sm rounded-pill px-4 fw-bold">Manage Jobs</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card bg-success text-white shadow-sm h-100 rounded-3 border-0">
+            <div class="card-body py-5 text-center">
+                <h1 class="display-3 fw-bold mb-0">@ViewBag.TotalApplications</h1>
+                <p class="card-text fs-5 mt-2">Total Applications</p>
+            </div>
+            <div class="card-footer bg-transparent border-top-0 pb-3 text-center">
+                <a asp-action="Applications" class="btn btn-light btn-sm rounded-pill px-4 fw-bold">Manage Applications</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card bg-info text-white shadow-sm h-100 rounded-3 border-0">
+            <div class="card-body py-5 text-center">
+                <h1 class="display-3 fw-bold mb-0">@ViewBag.TotalUsers</h1>
+                <p class="card-text fs-5 mt-2">Registered Users</p>
+            </div>
+            <div class="card-footer bg-transparent border-top-0 pb-3 text-center">
+                <span class="btn btn-light btn-sm disabled rounded-pill px-4 fw-bold">Manage Users (Coming Soon)</span>
+            </div>
+        </div>
+    </div>
+</div>

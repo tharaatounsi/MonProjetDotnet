@@ -1,0 +1,8 @@
+
+--------------------------------------------------
+TO: test@test.com
+DATE: 3/7/2026 12:09:00 PM
+SUBJECT: Application Status Update: Software Engineer
+--------------------------------------------------
+Congratulations Test! Your application for Software Engineer has been accepted. We will contact you shortly with the next steps.
+--------------------------------------------------

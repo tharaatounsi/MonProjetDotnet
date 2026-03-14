@@ -1,0 +1,15 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+C:\Users\DELL\source\repos\recrutementapp\recrutementapp\Models\Application.cs(4,7): warning CS0105: The using directive for 'System.ComponentModel.DataAnnotations.Schema' appeared previously in this namespace [C:\Users\DELL\source\repos\recrutementapp\recrutementapp\recrutementapp.csproj]
+C:\Users\DELL\source\repos\recrutementapp\recrutementapp\Models\Application.cs(44,22): error CS0102: The type 'Application' already contains a definition for 'JobOffer' [C:\Users\DELL\source\repos\recrutementapp\recrutementapp\recrutementapp.csproj]
+C:\Users\DELL\source\repos\recrutementapp\recrutementapp\Models\Application.cs(45,18): error CS0102: The type 'Application' already contains a definition for 'User' [C:\Users\DELL\source\repos\recrutementapp\recrutementapp\recrutementapp.csproj]
+
+Build FAILED.
+
+C:\Users\DELL\source\repos\recrutementapp\recrutementapp\Models\Application.cs(4,7): warning CS0105: The using directive for 'System.ComponentModel.DataAnnotations.Schema' appeared previously in this namespace [C:\Users\DELL\source\repos\recrutementapp\recrutementapp\recrutementapp.csproj]
+C:\Users\DELL\source\repos\recrutementapp\recrutementapp\Models\Application.cs(44,22): error CS0102: The type 'Application' already contains a definition for 'JobOffer' [C:\Users\DELL\source\repos\recrutementapp\recrutementapp\recrutementapp.csproj]
+C:\Users\DELL\source\repos\recrutementapp\recrutementapp\Models\Application.cs(45,18): error CS0102: The type 'Application' already contains a definition for 'User' [C:\Users\DELL\source\repos\recrutementapp\recrutementapp\recrutementapp.csproj]
+    1 Warning(s)
+    2 Error(s)
+
+Time Elapsed 00:00:01.84
